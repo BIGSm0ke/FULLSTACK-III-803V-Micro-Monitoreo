@@ -37,4 +37,5 @@ Cobertura: **100%**
 
 ## Capturas
 
-> _(Agregar captura del reporte JaCoCo y Swagger UI)_
+<img width="953" height="150" alt="image" src="https://github.com/user-attachments/assets/95607fa5-4ffe-47da-a101-08107ce1af83" />
+
